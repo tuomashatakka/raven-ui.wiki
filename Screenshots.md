@@ -1,0 +1,1 @@
+This page is used to keep the images out of the actual repository. 
